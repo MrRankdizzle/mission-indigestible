@@ -375,7 +375,7 @@ textarea{width:100%;min-height:110px;font:inherit;border:3px solid var(--ink);bo
 .tagp.y{background:var(--goodbg);color:var(--good)} .tagp.n{background:#fff4d1;color:#8a6200}.tagp.z{background:#eef2f6;color:var(--ink2)}
 
 html.calm *,html.calm *::before,html.calm *::after{animation-duration:.01s!important;animation-iteration-count:1!important;transition-duration:.01s!important}
-@media (prefers-reduced-motion:reduce){.hero .floaty,.bead,.hero .duo img,.brief .who img,.cheer img{animation:none}}
+/* Motion is on for everyone unless the student turns on Calm mode in the menu. Never read the device's own reduce-motion flag: many school computers have it on, which froze the animations. */
 @media(max-width:700px){#bar .pill{display:none}}
 @media(max-width:640px){.hero-in{padding:20px}.hero .duo img{width:84px;height:84px}.brief .who{display:none}.hq-top::before{background:rgba(18,38,63,.85)}}
 
